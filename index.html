@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>梦叶工作室 | 领先的二次元游戏高净值代行服务商</title>
+    <!-- 引入 CDN 资源 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root { scroll-behavior: smooth; }
+        body { font-family: 'Inter', 'Microsoft YaHei', sans-serif; background-color: #050b15; color: #e2e8f0; }
+        .glass-nav { background: rgba(5, 11, 21, 0.8); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+        .gradient-text { background: linear-gradient(135deg, #60a5fa 0%, #a855f7 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .card-hover { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(255, 255, 255, 0.05); }
+        .card-hover:hover { transform: translateY(-8px); border-color: rgba(96, 165, 250, 0.3); background: rgba(30, 41, 59, 0.5); }
+        .hero-bg { position: relative; overflow: hidden; }
+        .hero-bg::before { content: ''; position: absolute; top: -10%; left: -10%; width: 40%; height: 40%; background: radial-gradient(circle, rgba(59, 130, 246, 0.15) 0%, transparent 70%); z-index: -1; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- 导航栏 -->
+    <nav class="glass-nav fixed w-full z-50 top-0">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center font-bold text-white italic">M</div>
+                <span class="text-xl font-bold tracking-tight">梦叶工作室<span class="text-blue-500 italic text-sm ml-1">DreamLeaf</span></span>
+            </div>
+            <div class="hidden md:flex space-x-10 text-sm font-medium text-gray-400">
+                <a href="#home" class="hover:text-blue-400 transition">首页</a>
+                <a href="#services" class="hover:text-blue-400 transition">服务体系</a>
+                <a href="#security" class="hover:text-blue-400 transition">安全合规</a>
+                <a href="#about" class="hover:text-blue-400 transition">关于我们</a>
+            </div>
+            <a href="#contact" class="bg-blue-600 hover:bg-blue-500 text-white px-6 py-2.5 rounded-full text-sm font-semibold transition shadow-lg shadow-blue-500/20">
+                商务咨询
+            </a>
+        </div>
+    </nav>
+
+    <!-- 主视觉区 -->
+    <section id="home" class="hero-bg pt-48 pb-32 px-6">
+        <div class="max-w-7xl mx-auto text-center">
+            <span class="inline-block px-4 py-1.5 mb-6 text-xs font-semibold tracking-widest text-blue-400 uppercase bg-blue-400/10 border border-blue-400/20 rounded-full">
+                Professional Game Outsourcing
+            </span>
+            <h1 class="text-5xl md:text-7xl font-bold mb-8 tracking-tight">
+                让您的账号价值<br><span class="gradient-text">重塑增长曲线</span>
+            </h1>
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-12 leading-relaxed">
+                专注二次元游戏高阶代行，通过企业化管理流程与资深玩家团队，提供从资源获取到账号养成的一站式闭环方案。
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <button class="bg-white text-gray-900 px-10 py-4 rounded-xl font-bold hover:bg-gray-100 transition">即刻委托</button>
+                <button class="bg-gray-800 text-white px-10 py-4 rounded-xl font-bold border border-gray-700 hover:bg-gray-700 transition">查看案例</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心服务 -->
+    <section id="services" class="py-24 bg-[#0a111e]/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-16">
+                <h2 class="text-3xl font-bold mb-4">企业级服务矩阵</h2>
+                <p class="text-gray-500">Service Matrix</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- 自动化代肝 -->
+                <div class="card-hover p-8 rounded-3xl bg-gray-900/40">
+                    <div class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center mb-6 text-blue-500">
+                        <i class="fa-solid fa-bolt-lightning text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-white">日常精细化管理</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">针对《原神》、《崩坏：星穹铁道》等主流二游，提供覆盖每日委托、体力规划、活动满奖的极致响应服务。</p>
+                    <ul class="text-xs text-gray-500 space-y-2">
+                        <li><i class="fa-solid fa-check text-blue-500 mr-2"></i>全活动奖励 100% 覆盖</li>
+                        <li><i class="fa-solid fa-check text-blue-500 mr-2"></i>定制化资源配比方案</li>
+                    </ul>
+                </div>
+                <!-- 深度代行 -->
+                <div class="card-hover p-8 rounded-3xl bg-gray-900/40 border-blue-500/10">
+                    <div class="w-12 h-12 bg-purple-500/10 rounded-xl flex items-center justify-center mb-6 text-purple-500">
+                        <i class="fa-solid fa-trophy text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-white">高难/深渊挑战</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">顶尖职业选手团队，承接高难度关卡、深渊满星、肉鸽全收集等进阶业务，解决玩家成长瓶颈。</p>
+                    <ul class="text-xs text-gray-500 space-y-2">
+                        <li><i class="fa-solid fa-check text-purple-500 mr-2"></i>极简配队通关演示</li>
+                        <li><i class="fa-solid fa-check text-purple-500 mr-2"></i>数据化通关报告反馈</li>
+                    </ul>
+                </div>
+                <!-- 资产运营 -->
+                <div class="card-hover p-8 rounded-3xl bg-gray-900/40">
+                    <div class="w-12 h-12 bg-emerald-500/10 rounded-xl flex items-center justify-center mb-6 text-emerald-500">
+                        <i class="fa-solid fa-chart-line text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-white">长线资产运营</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">为高净值用户提供账号长线资产价值分析与抽卡规划，确保每一份资源都投入在最具性价比的赛道。</p>
+                    <ul class="text-xs text-gray-500 space-y-2">
+                        <li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>周期性资产报告</li>
+                        <li><i class="fa-solid fa-check text-emerald-500 mr-2"></i>版本前瞻规划咨询</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 安全合规保障 -->
+    <section id="security" class="py-24 border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-3xl font-bold mb-6 italic">Security & Reliability</h2>
+                <h3 class="text-4xl font-bold mb-8">五重安全防护，<br>捍卫账号主权。</h3>
+                <div class="space-y-6">
+                    <div class="flex items-start space-x-4">
+                        <div class="mt-1 text-blue-500"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div>
+                            <h4 class="font-bold text-lg">原生设备环境登录</h4>
+                            <p class="text-sm text-gray-500">一机一号，固定 IP 物理层规避异地风险，杜绝任何第三方违规脚本。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="mt-1 text-blue-500"><i class="fa-solid fa-lock"></i></div>
+                        <div>
+                            <h4 class="font-bold text-lg">隐私脱敏机制</h4>
+                            <p class="text-sm text-gray-500">客服与执行分离，全过程录像监控，用户资料加密存储，完工即删。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="bg-gray-900/50 p-6 rounded-2xl text-center">
+                    <div class="text-3xl font-bold text-blue-500 mb-2">99.9%</div>
+                    <div class="text-xs text-gray-500">交付达成率</div>
+                </div>
+                <div class="bg-gray-900/50 p-6 rounded-2xl text-center">
+                    <div class="text-3xl font-bold text-purple-500 mb-2">0</div>
+                    <div class="text-xs text-gray-500">安全合规事故</div>
+                </div>
+                <div class="bg-gray-900/50 p-6 rounded-2xl text-center col-span-2">
+                    <div class="text-3xl font-bold text-emerald-500 mb-2">24/7</div>
+                    <div class="text-xs text-gray-500">全时段技术响应</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们/底部 -->
+    <footer id="contact" class="bg-gray-950 pt-20 pb-10 px-6 border-t border-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-2">
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-8 h-8 bg-blue-600 rounded flex items-center justify-center font-bold text-white italic text-xs">M</div>
+                        <span class="text-xl font-bold tracking-tight text-white">梦叶工作室</span>
+                    </div>
+                    <p class="text-gray-500 text-sm max-w-sm mb-6">
+                        我们致力于构建专业、透明、高效的二次元游戏服务生态，连接每一位对极致体验有追求的玩家。
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-900 rounded-full flex items-center justify-center text-gray-400 hover:text-white transition"><i class="fa-brands fa-weixin"></i></a>
+                        <a href="#" class="w-10 h-10 bg-gray-900 rounded-full flex items-center justify-center text-gray-400 hover:text-white transition"><i class="fa-brands fa-qq"></i></a>
+                        <a href="#" class="w-10 h-10 bg-gray-900 rounded-full flex items-center justify-center text-gray-400 hover:text-white transition"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 text-white text-sm uppercase tracking-widest">服务导览</h4>
+                    <ul class="text-gray-500 text-sm space-y-4">
+                        <li><a href="#" class="hover:text-blue-400 transition">托管价目表</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">安全技术标准</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">售后赔付体系</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 text-white text-sm uppercase tracking-widest">合作加盟</h4>
+                    <ul class="text-gray-500 text-sm space-y-4">
+                        <li><a href="#" class="hover:text-blue-400 transition">执行手招募</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">商务代理</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">品牌联动</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-900 pt-8 flex flex-col md:row justify-between items-center text-gray-600 text-xs">
+                <p>&copy; 2026 梦叶工作室 DreamLeaf Studio. All Rights Reserved.</p>
+                <div class="mt-4 md:mt-0 space-x-6">
+                    <a href="#" class="hover:text-gray-400">服务条款</a>
+                    <a href="#" class="hover:text-gray-400">免责声明</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 平滑滚动脚本 -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
